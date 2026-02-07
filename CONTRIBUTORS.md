@@ -8,4 +8,4 @@ Use commit message: "docs: add <your-username> to contributors"
 -
 -->
 ...
-<!-- @<Mad2726>
+<!-- @<Mad2726>git push -u origin add-contributor
